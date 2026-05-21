@@ -1,0 +1,12 @@
+# Compiled class files
+build/
+*.class
+
+# Ignore heavy packet capture files
+*.pcap
+
+# Ignore executables
+*.exe
+
+# Ignore IDE specific folders
+.vscode/
